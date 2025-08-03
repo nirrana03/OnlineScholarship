@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<style>
+    body {
+        background-color: #4777F5;
+        background-image: linear-gradient(white,#4777F5)
+    }
+
+    .container {
+        height: 1054px;
+        width: 960px;
+        border: 2px solid black;
+        border-radius: 8px;
+        box-shadow: 5px 5px 5px black;
+        margin-left: 299px;
+        margin-top: 100px;
+        padding-left: 10px;
+        background-color: white;
+        font-family: Arial, Helvetica, sans-serif;
+        animation-name: up;
+        animation-duration: 1s;
+    }
+    
+    @keyframes up{
+        from{
+            margin-bottom: 100%;
+        }
+        to{
+            margin-top: 0%;
+        }
+    }
+
+    .button {
+        background-color: rgb(84, 2, 111);
+        border: none;
+        color: white;
+        padding: 16px 32px;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        font-size: 16px;
+        margin: 4px 2px;
+        margin-top: 8px;
+        transition-duration: 0.4s;
+        cursor: pointer;
+        border-radius: 80px;
+        justify-content: center;
+    }
+
+    .button {
+        background-color: white;
+        color: white;
+        border: 2px solid rgb(84, 2, 111);
+        width: 80%;
+        color: black;
+    }
+
+    .button:hover {
+        background-color: #4777F5;
+        color: black;
+    }
+</style>
+
+<body>
+    <div class="container">
+        <form name="form1"  action="List Of Scholarship.pdf"  onsubmit="return validateform()">
+            <center><h1>Registration form</h1></center>
+            <label>First Name</label>
+            <input type="text" name="fname" size="25">
+            &nbsp;&nbsp;&nbsp;&nbsp;
+            <label>Middle Name</label>
+            <input type="text" name="mname" size="25">
+            &nbsp;&nbsp;&nbsp;&nbsp;
+            <label>Last Name</label>
+            <input type="text" name="lname" size="25">
+            <br>
+            <br>
+            <br>
+            <label>Date of Birth</label>
+            <input type="date" name="date">
+            &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <label>Gender:</label>
+            &nbsp;&nbsp;&nbsp;
+            <label>Male</label>
+            <input type="radio" id="male" name="gender" value="Male">
+            &nbsp;&nbsp;&nbsp;
+            <label>Female</label>
+            <input type="radio" id="female" name="gender" value="Female">
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <label>Disabilty:</label>
+            &nbsp;&nbsp;&nbsp;
+            <label>Yes</label>
+            <input type="radio" id="y" name="dis" value="Male">
+            &nbsp;&nbsp;&nbsp;
+            <label>No</label>
+            <input type="radio" id="n" name="dis" value="Male">
+            <br>
+            <br>
+            <br>
+            <label>Mobile Number</label>
+            <input type="text" name="mnum" size="40">
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <label>Aadhar Card</label>
+            <input type="text" name="aadhar" size="40">
+            <br>
+            <br>
+            <br>
+            <label>Caste:</label>
+            &nbsp;&nbsp;&nbsp;
+            <input type="text" name="cas" size="40">
+            <br>
+            <br>
+            <br>
+            <label>Address</label>
+            <input type="text" name="add" size="90">
+            &nbsp;&nbsp;&nbsp;
+            <label>Landmark</label>
+            <input type="text" name="land" size="20">
+            &nbsp;&nbsp;&nbsp;
+            <br>
+            <br>
+            <br>
+            <label>City</label>
+            <input type="text" name="city" size="20">
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <label>District:</label>
+            <select name="dis" id="abc">
+                <optioN><i>select</i></option>
+                <option name="">Ahmedabad</option>
+                <option name="">Amreli</option>
+                <option name="">Anand</option>
+                <option name="">Aravalli</option>
+                <option name="">Banaskantha</option>
+                <option name="">Bharuch</option>
+                <option name="">Bhavnagar</option>
+                <option name="">Botad</option>
+                <option name="">Chhota Udaipur</option>
+                <option name="">Dahod</option>
+                <option name="">Dang</option>
+                <option name="">Devbhoomi Dwarka</option>
+                <option name="">Gandhinagar</option>
+                <option name="">Gir Somnath</option>
+                <option name="">Jamnagar</option>
+                <option name="">Junagadh</option>
+                <option name="">Kutch</option>
+                <option name="">Kheda</option>
+                <option name="">Mahisagar</option>
+                <option name="">Mehsana</option>
+                <option name="">Morbi</option>
+                <option name="">Narmada</option>
+                <option name="">Navsari</option>
+                <option name="">Panchmahal</option>
+                <option name="">Patan</option>
+                <option name="">Porbandar</option>
+                <option name="">Rajkot</option>
+                <option name="">Sabarkantha</option>
+                <option name="">Surat</option>
+                <option name="">Surendranagar</option>
+                <option name="">Tapi</option>
+                <option name="">Vadodara</option>
+                <option name="">Valsad</option>
+            </select>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <label>Pincode</label>
+            <input type="text" id="pin" name="pin" size="20">
+            <br>
+            <br>
+            <br>
+            <label>Stream:</label>
+            &nbsp;&nbsp;&nbsp;
+            <label>PCM</label>
+            <input type="radio" id="pcm" name="str" value="pcm">
+            &nbsp;&nbsp;&nbsp;
+            <label>PCB</label>
+            <input type="radio" id="pcb" name="str" value="pcb">
+            &nbsp;&nbsp;&nbsp;
+            <label>Others</label>
+            <input type="radio" id="oth" name="str" value="pcb">
+            <br>
+            <br>
+            <br>
+            <label>12th Marks:</label>
+            <br>
+            <label>Physics</label>
+            <input type="text" name="phy" size="5">
+            &nbsp;&nbsp;&nbsp;
+            <label>Chemistry</label>
+            <input type="text" name="chem" size="5">
+            &nbsp;&nbsp;&nbsp;
+            <label>Maths</label>
+            <input type="text" name="Mat" size="5">
+            &nbsp;&nbsp;&nbsp;
+            <label>Biology</label>
+            <input type="text" name="bio" size="5">
+            &nbsp;&nbsp;&nbsp;
+            <label>Total</label>
+            <input type="text" name="tot" size="5">
+            &nbsp;&nbsp;&nbsp;
+            <label>Percentage</label>
+            <input type="text" name="per" size="5">
+            <br>
+            <br>
+            <hr>
+            <br>
+            <fieldset>
+                <legend>Enter your parents details:</legend>
+                <br>
+                <label>Father's Name</label>
+                <input type="text" name="faname" size="40">
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <label>Mobile Number</label>
+                <input type="text" name="fnum" size="40">
+                <br>
+                <br>
+                <br>
+                <br>
+                <label>Mother's Name</label>
+                <input type="text" name="motname" size="40">
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <label>Mobile Number</label>
+                <input type="text" name="mnum" size="40">
+                <br>
+                <br>
+                <br>
+                <br>
+                <label>Occupation</label>
+                <input type="text" name="occ" size="30">
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <label>Annual Income</label>
+                <input type="text" name="income" size="30">
+                <br>
+                <br>
+            </fieldset>
+            <br>
+            <br>
+            <input type="checkbox" name="check" id="ch" required>&nbsp;I do hereby declare that all the above information given by me are true to the best of my knowledge and belief.
+            <br>
+            <br>
+            <center>
+                <input type="submit" class="button" name="submit" value="SUBMIT">
+            </center>
+        </form>
+    </div>
+    <script>
+        function validateform(){
+            var f1=document.form1.fname.value; 
+            var l1=document.form1.lname.value;
+            var a1=document.form1.aadhar.value;
+            var c1=document.form1.cas.value;
+
+
+            if (f1==null || f1==""){  
+                alert(" Firstname can't be blank");  
+                return false;
+            }
+
+            else if (l1==null || l1==""){  
+                alert("Lastname can't be blank");  
+                return false;
+            }
+            if (a1==null|| a1==""){  
+                alert(" Aadhar Card no. is must");  
+                return false;
+            }
+            else if (a1.length<16){
+                alert("Invalid number");
+                return false;
+             }
+             else if (c1==null || c1==""){  
+                alert("Caste Name is Compulsory");  
+                return false;
+        
+        }
+    }
+</script>
+</body>
+
+</html>
